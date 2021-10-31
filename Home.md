@@ -22,12 +22,12 @@ Github uses the default ```main``` branch now instead of ```master```.
 2. use ```git branch <name>``` to create a new branch
 3. use the following tree structure
 
-* 1. 1. -- main
-* 1. 1. ---- dev
-* 1. 1. ------ wip-feature01
-* 1. 1. ------ wip-feature02
-* 1. 1. ------ debug-images
-* 1. 1. ------ debug-somefunction
+* -- main
+* ---- dev
+* ------ wip-feature01
+* ------ wip-feature02
+* ------ debug-images
+* ------ debug-somefunction
 
 4. to track a branch upstream use ```git push -u <branch>```
 
