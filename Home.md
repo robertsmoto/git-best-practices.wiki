@@ -39,6 +39,7 @@ Here is how I keep a clean commit history:
 3. when it it tested, change to the dev branch ```git checkout dev```
 4. merge the feature branch using ```git merge <feature branch> --squash```
 5. you will need to commit and push the dev branch most likely to a staging server
+6. after developing a feature, and merge --squash into dev, the feature branch can be safely deleted
 
 Note same proceedure for the main branch:
 1. use ```git checkout main```
