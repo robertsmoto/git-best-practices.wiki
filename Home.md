@@ -17,7 +17,7 @@ It is possible to clone a wiki.
 
 # Branch
 Github uses the default 'main' branch now instead of 'master'.
-1. use '''git branch''' to 
+1. use ```git branch``` to 
 
 # Merge
 here is how to merge
