@@ -20,7 +20,8 @@ It is possible to clone a wiki.
 Github uses the default ```main``` branch now instead of ```master```.
 1. use ```git checkout <branch>``` to move to another branch
 2. use ```git branch <name>``` to create a new branch
-3. use the following tree structure
+3. to track a branch upstream use ```git push -u <branch>```
+4. use the following tree structure
 
 * -- main
 * ---- dev
