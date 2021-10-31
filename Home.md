@@ -20,7 +20,7 @@ It is possible to clone a wiki.
 Github uses the default ```main``` branch now instead of ```master```.
 1. use ```git checkout <branch>``` to move to another branch
 2. use ```git branch <name>``` to create a new branch
-3. to track a branch upstream use ```git push -u <branch>```
+3. to track a branch upstream use ```git push -u origin <branch>```
 4. use the following tree structure
 
 * -- main
@@ -39,7 +39,7 @@ ref: https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-histo
 1. Rename the current branch to main ```git branch -m main```
 1. Finally, force update your repository ```git push -f origin main```
 
-4. to track a branch upstream use ```git push -u <branch>```
+4. to track a branch upstream use ```git push -u origin <branch>```
 
 
 # Merge
