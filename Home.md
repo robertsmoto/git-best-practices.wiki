@@ -18,7 +18,28 @@ It is possible to clone a wiki.
 
 # Branch
 Github uses the default ```main``` branch now instead of ```master```.
-1. use ```git branch``` to 
+1. use ```git checkout <branch>``` to move to another branch
+2. use ```git branch <name>``` to create a new branch
+3. use the following tree structure
+-- main
+---- dev
+------ wip-feature01
+------ wip-feature02
+------ debug-images
+------ debug-somefunction
+
+4. to track a branch upstream use ```git push -u <branch>```
+
 
 # Merge
-here is how to merge
+Here is how I keep a clean commit history:
+1. use ```git checkout <branch>``` to do work on a feature branch
+2. save and commit this branch as much as you like
+3. when it it tested, change to the dev branch ```git checkout dev```
+4. merge the feature branch using ```git merge <feature branch> --squash```
+5. you will need to commit and push the dev branch most likely to a staging server
+
+Note same proceedure for the main branch:
+1. use ```git checkout main```
+2. ```git merge dev --squash```
+3. commit and push the main branch to the production server
