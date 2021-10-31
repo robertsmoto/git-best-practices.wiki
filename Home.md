@@ -29,6 +29,15 @@ Github uses the default ```main``` branch now instead of ```master```.
 * ------ debug-images
 * ------ debug-somefunction
 
+## Cleaning a main branch with too much commit history
+ref: https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-history-in-github
+1. Checkout ```git checkout --orphan latest_branch```
+1. Add all the files ```git add -A```
+1. Commit the changes ```git commit -am "commit message"```
+1. Delete the branch ```git branch -D main```
+1. Rename the current branch to main ```git branch -m main```
+1. Finally, force update your repository ```git push -f origin main```
+
 4. to track a branch upstream use ```git push -u <branch>```
 
 
