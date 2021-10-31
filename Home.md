@@ -21,12 +21,12 @@ Github uses the default ```main``` branch now instead of ```master```.
 1. use ```git checkout <branch>``` to move to another branch
 2. use ```git branch <name>``` to create a new branch
 3. use the following tree structure
--- main
----- dev
------- wip-feature01
------- wip-feature02
------- debug-images
------- debug-somefunction
+a. -- main
+b. ---- dev
+c. ------ wip-feature01
+d. ------ wip-feature02
+e. ------ debug-images
+f. ------ debug-somefunction
 
 4. to track a branch upstream use ```git push -u <branch>```
 
